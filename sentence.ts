@@ -1,0 +1,2 @@
+export const SENTENCE =
+  "Inspired by Mahogany Teakwood: 170 g soy wax, 17 g oil (mahogany, black teakwood, dark oak, lavender), 2 g wick. Melt to 80 C, stir 2 min, pour 65 C, cure 5 days. Trim wick; never burn unattended.";
